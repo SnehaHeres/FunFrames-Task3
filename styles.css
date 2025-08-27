@@ -1,0 +1,101 @@
+/* General Dark Theme */
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: #010101;
+  color: #faf7f7;
+  scroll-behavior: smooth;
+}
+
+/* Header Section */
+.welcome-section {
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(90deg, #6a11cb, #9f25fc);
+  color: rgb(255, 255, 255);
+  position: relative;
+}
+.info {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  text-align: right;
+}
+
+/* Quiz Section */
+.quiz-section {
+  padding: 40px;
+  text-align: center;
+}
+.quiz-question {
+  margin-bottom: 20px;
+}
+.option {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  background: #fcfefe;
+  border: 3px solid #6e15ce;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 60%;
+  max-width: 400px;
+}
+.option:hover {
+  background: #6a11cb;
+  color: white;
+}
+.correct { background: #1e4620 !important; border-color: #28a745; }
+.wrong { background: #461e1e !important; border-color: #dc3545; }
+
+/* Jokes Section */
+.jokes-section {
+  text-align: center;
+  padding: 50px;
+  background: #010101;
+}
+#joke-btn {
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  background: #03b9ca;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+#joke-btn:hover {
+  background: #6a11cb;
+}
+
+/* Greeting Section */
+.greeting-section {
+  text-align: center;
+  padding: 30px;
+  background: linear-gradient(90deg, #2575fc, #a079ca);
+  color: white;
+}
+
+.signature { font-family: 'JetBrains Mono', ui-monospace, monospace; letter-spacing:1px; }
+
+.signature {
+  
+  text-align: center;
+  margin-top: 20px;
+  font-size: 1.2rem;
+  color: #ff9ff3;
+  font-family: 'Courier New', monospace;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.signature span {
+  font-weight: bold;
+  color: #47023e;
+  text-shadow: 0px 0px 8px #e424a1;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
